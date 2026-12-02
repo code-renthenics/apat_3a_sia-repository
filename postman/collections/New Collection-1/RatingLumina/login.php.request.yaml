@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost/it304-3a-luzano-jeff-dev/api/login.php
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \"username\": \"admin\",\r
+
+    \"password\": \"admin@123\"\r
+
+    \r
+
+    }"
+order: 2000

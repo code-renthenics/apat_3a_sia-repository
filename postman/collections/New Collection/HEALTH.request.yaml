@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost/INTPROG/it304-3a-apat-alren-john-dev/api/health.php
+method: GET
+order: 2000

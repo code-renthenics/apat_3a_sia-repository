@@ -1,0 +1,5 @@
+$kind: http-request
+name: PUPILS
+url: http://localhost/INTPROG/it304-3a-apat-alren-john-dev/api/pupils.php
+method: POST
+order: 4000

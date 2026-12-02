@@ -1,0 +1,22 @@
+| Endpoint | Method | Purpose |
+|--------|--------|--------|
+| `health.php` | GET | Checks whether the API is working. |
+| `login.php` | POST | Logs in a teacher or school head. |
+| `me.php` | GET | Checks the currently logged-in user and their session. |
+| `logout.php` | POST | Logs out the current user. |
+| `sections.php` | GET | Retrieves available sections. |
+| `pupils.php` | GET | Retrieves pupil records the user is permitted to see. |
+| `pupils.php` | POST | Adds a new pupil. |
+| `pupils.php?id=1` | GET | Retrieves the pupil with ID `1`\. |
+| `pupils.php?id=1` | PUT | Updates the pupil with ID `1`\. |
+| `pupils.php?id=1` | DELETE | Deletes the pupil with ID `1`\. |
+| `reading_levels.php` | GET | Retrieves the available reading levels. |
+| `reading_levels.php` | POST | Adds a reading level. |
+| `reading_levels.php?id=1` | PUT | Updates reading level `1`\. |
+| `reading_levels.php?id=1` | DELETE | Deletes reading level `1`\. |
+| `assessments.php` | GET | Retrieves reading assessment records. |
+| `assessments.php` | POST | Creates a reading assessment. |
+| `assessments.php?id=1` | PUT | Updates assessment `1`\. |
+| `assessments.php?id=1` | DELETE | Deletes assessment `1`\. |
+| `progress.php` | GET | Retrieves pupil reading progress information. |
+| `progress.php?still_at_frustration=1` | GET | Filters for pupils whose latest post-test is still at the frustration level. |

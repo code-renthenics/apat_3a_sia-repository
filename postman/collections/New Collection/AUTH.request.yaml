@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: http://localhost/INTPROG/it304-3a-apat-alren-john-dev/api/login.php
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"teacher1\",\r
+
+    \    \"password\": \"teacher123\"\r
+
+    \r
+
+    }"
+order: 1000
